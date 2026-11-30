@@ -7,6 +7,8 @@ A playful React memory game where players flip cards to find matching emoji pair
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
 
+**Live Demo:** [View Live App](https://react-project-card-flip-game.vercel.app/)
+
 ## Overview
 
 Memory Match Mania is a classic concentration-style card game where each pair of cards contains the same emoji. The player flips two cards at a time, tries to remember their positions, and matches all pairs before running out of moves or to beat their personal best.
